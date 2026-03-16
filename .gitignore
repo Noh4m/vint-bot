@@ -1,0 +1,11 @@
+.env
+data/cookies.json
+data/processed_messages.json
+data/processed_offers.json
+data/photos/
+vinted_bot.log
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
